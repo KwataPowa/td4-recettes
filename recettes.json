@@ -10,7 +10,7 @@
       "Placer une amande au fond de chaque cannelure du moule, puis la pâte.",
       "Laisser lever encore 1 h, puis cuire 45 minutes à 180 °C."
     ],
-    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/kougelhopf.jpg"
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/kougelhopf.jpg"
   },
   {
     "nom": "Coq au riesling",
@@ -22,7 +22,7 @@
       "Couvrir et laisser mijoter 45 minutes.",
       "Ajouter les champignons et la crème, puis cuire encore 15 minutes."
     ],
-    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/coq-au-riesling.jpg"
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/coq-au-riesling.jpg"
   },
   {
     "nom": "Salade de cervelas",
@@ -33,7 +33,7 @@
       "Émincer l'oignon et les cornichons.",
       "Mélanger le tout avec une vinaigrette à la moutarde."
     ],
-    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/salade-de-cervelas.jpg"
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/salade-de-cervelas.jpg"
   },
   {
     "nom": "Tarte aux quetsches",
@@ -45,7 +45,7 @@
       "Les disposer serrées sur la pâte, côté peau en dessous.",
       "Cuire 40 minutes à 200 °C, puis saupoudrer de sucre et de cannelle."
     ],
-    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/tarte-aux-quetsches.jpg"
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/tarte-aux-quetsches.jpg"
   },
   {
     "nom": "Bibeleskaes",
@@ -57,7 +57,7 @@
       "Ajouter la ciboulette, l'ail et l'échalote hachés, saler et poivrer.",
       "Servir avec les pommes de terre chaudes."
     ],
-    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/bibeleskaes.jpg"
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/bibeleskaes.jpg"
   },
   {
     "nom": "Fleischschnacka",
@@ -69,7 +69,7 @@
       "Couper le rouleau en tranches de 3 cm.",
       "Dorer les tranches à la poêle, puis les laisser cuire dans le bouillon."
     ],
-    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/fleischschnacka.jpg"
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/fleischschnacka.jpg"
   },
   {
     "nom": "Pain perdu",
@@ -80,7 +80,7 @@
       "Tremper les tranches de pain dans ce mélange.",
       "Les dorer au beurre dans une poêle, deux minutes de chaque côté."
     ],
-    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/pain-perdu.jpg"
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/pain-perdu.jpg"
   },
   {
     "nom": "Bredele",
@@ -92,6 +92,6 @@
       "Laisser reposer 30 minutes au frais.",
       "Étaler, découper des formes à l'emporte-pièce et cuire 10 minutes à 180 °C."
     ],
-    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/bredele.jpg"
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/bredele.jpg"
   }
 ]
