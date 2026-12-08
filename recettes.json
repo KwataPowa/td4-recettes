@@ -1,0 +1,97 @@
+[
+  {
+    "nom": "Kougelhopf",
+    "dureeMinutes": 180,
+    "ingredients": ["Farine", "Lait", "Levure de boulanger", "Beurre", "Œufs", "Raisins secs", "Amandes"],
+    "etapes": [
+      "Faire tremper les raisins secs dans un peu d'eau tiède.",
+      "Pétrir la farine, le lait tiède, la levure, les œufs et le beurre mou.",
+      "Ajouter les raisins égouttés et laisser lever 1 h.",
+      "Placer une amande au fond de chaque cannelure du moule, puis la pâte.",
+      "Laisser lever encore 1 h, puis cuire 45 minutes à 180 °C."
+    ],
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/kougelhopf.jpg"
+  },
+  {
+    "nom": "Coq au riesling",
+    "dureeMinutes": 90,
+    "ingredients": ["Poulet en morceaux", "Riesling", "Champignons", "Échalotes", "Crème", "Beurre"],
+    "etapes": [
+      "Faire dorer les morceaux de poulet dans le beurre.",
+      "Ajouter les échalotes émincées, puis verser le riesling.",
+      "Couvrir et laisser mijoter 45 minutes.",
+      "Ajouter les champignons et la crème, puis cuire encore 15 minutes."
+    ],
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/coq-au-riesling.jpg"
+  },
+  {
+    "nom": "Salade de cervelas",
+    "dureeMinutes": 15,
+    "ingredients": ["Cervelas", "Gruyère", "Oignon rouge", "Cornichons", "Moutarde", "Vinaigre"],
+    "etapes": [
+      "Couper le cervelas et le gruyère en lamelles.",
+      "Émincer l'oignon et les cornichons.",
+      "Mélanger le tout avec une vinaigrette à la moutarde."
+    ],
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/salade-de-cervelas.jpg"
+  },
+  {
+    "nom": "Tarte aux quetsches",
+    "dureeMinutes": 60,
+    "ingredients": ["Pâte brisée", "Quetsches", "Sucre", "Cannelle"],
+    "etapes": [
+      "Étaler la pâte dans un moule.",
+      "Couper les quetsches en deux, retirer les noyaux.",
+      "Les disposer serrées sur la pâte, côté peau en dessous.",
+      "Cuire 40 minutes à 200 °C, puis saupoudrer de sucre et de cannelle."
+    ],
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/tarte-aux-quetsches.jpg"
+  },
+  {
+    "nom": "Bibeleskaes",
+    "dureeMinutes": 15,
+    "ingredients": ["Fromage blanc", "Crème", "Ciboulette", "Ail", "Échalote", "Pommes de terre"],
+    "etapes": [
+      "Cuire les pommes de terre à l'eau, avec leur peau.",
+      "Mélanger le fromage blanc avec la crème.",
+      "Ajouter la ciboulette, l'ail et l'échalote hachés, saler et poivrer.",
+      "Servir avec les pommes de terre chaudes."
+    ],
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/bibeleskaes.jpg"
+  },
+  {
+    "nom": "Fleischschnacka",
+    "dureeMinutes": 75,
+    "ingredients": ["Pâte à nouilles", "Viande de pot-au-feu", "Oignon", "Persil", "Œuf", "Bouillon"],
+    "etapes": [
+      "Hacher la viande avec l'oignon et le persil, puis lier avec l'œuf.",
+      "Étaler la farce sur la pâte et la rouler.",
+      "Couper le rouleau en tranches de 3 cm.",
+      "Dorer les tranches à la poêle, puis les laisser cuire dans le bouillon."
+    ],
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/fleischschnacka.jpg"
+  },
+  {
+    "nom": "Pain perdu",
+    "dureeMinutes": 20,
+    "ingredients": ["Pain rassis", "Lait", "Œufs", "Sucre", "Beurre"],
+    "etapes": [
+      "Battre les œufs avec le lait et le sucre.",
+      "Tremper les tranches de pain dans ce mélange.",
+      "Les dorer au beurre dans une poêle, deux minutes de chaque côté."
+    ],
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/pain-perdu.jpg"
+  },
+  {
+    "nom": "Bredele",
+    "dureeMinutes": 50,
+    "ingredients": ["Farine", "Beurre", "Sucre", "Œuf", "Sucre vanillé"],
+    "etapes": [
+      "Mélanger la farine, le sucre et le sucre vanillé.",
+      "Ajouter le beurre mou et l'œuf, puis former une boule.",
+      "Laisser reposer 30 minutes au frais.",
+      "Étaler, découper des formes à l'emporte-pièce et cuire 10 minutes à 180 °C."
+    ],
+    "photo": "https://raw.githubusercontent.com/KwataPowa/td4-recettes/main/photos/bredele.jpg"
+  }
+]
